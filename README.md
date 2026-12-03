@@ -1,6 +1,6 @@
 ### Oi, eu sou o Yuri
 
-Dev backend. Fora do expediente, pratico **agentmaxxing econômico**: como não tenho infinitas assinaturas, foco em otimizar meus fluxos multi-agente pra espremer o máximo de performance e tasks entregues.
+Fora do expediente, pratico **agentmaxxing econômico**: como não tenho infinitas assinaturas, foco em otimizar meus fluxos multi-agente pra espremer o máximo de performance e tasks entregues.
 
 #### O que ando construindo
 
@@ -14,7 +14,6 @@ Dev backend. Fora do expediente, pratico **agentmaxxing econômico**: como não 
 | :--- | :--- |
 | [**oma-clipmanager**](https://github.com/YuriRCosta/oma-clipmanager) | Gerenciador de clipboard para Hyprland/Omarchy, com preview de imagem e busca fuzzy |
 | [**FileTree**](https://github.com/YuriRCosta/FileTree) | Sidebar de arquivos estilo IDE para Omarchy, com Git status e uma CLI que agentes de IA conseguem controlar |
-| [**gcpai**](https://github.com/YuriRCosta/gcpai) | CLI que usa IA para escrever commits, nomear branches e abrir PRs |
 
 #### Stack
 
